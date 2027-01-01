@@ -1,0 +1,9 @@
+bbd387faed0d2393ebc2a5104bfe25c089b351cb346cf01bb04ee34239a3d61c  ./2026-v2/changes.json
+68a98297e4b0ecd3d8102c9a3e78f4582d34212931be9a6c5fb68262ff429752  ./2026-v2/data-dictionary.txt
+3844985aa828bfdd24eb05af5e1e2d0916aa89bacd7092687166b0229273f138  ./2026-v2/password-policy-transparency-evidence-brief.pdf
+fbdeb80e9e2da8dc893d35cb1e00b4e3f0200dc2f58fe4388ac245e48071999e  ./2026-v2/source-retrieval-review.json
+a923bc34f2993dc9d29653fa0afe1c5d21728768a52cbd31980f106b8746d3aa  ./2026-v2/website-password-requirements-2026-v2.csv
+46b5fa61c7573aaad8f04922247d91c676e606e4f6fdf10f07d79ec348386520  ./2026-v2/website-password-requirements-2026-v2.json
+54d88d58a83056c68550423010de4e986ecc817b6cefeceaa4e0f531fb28dbc2  ./CITATION.cff
+9a7e6078b08da48e0cd5ad0b8b651f1852bcbc6007a866d15c9cb3c21b44fb16  ./LICENSE.txt
+e8eb0c126df499df732b609c0ec2a41b66bf43681cd5adb6e904768aee057436  ./README.md

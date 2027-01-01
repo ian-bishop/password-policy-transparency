@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the applicable version of this dataset and its source study."
+type: dataset
+title: "What public documentation tells us about password policies across 100 consumer services"
+authors:
+  - name: "GenerateMyPassword / United Internet Ventures LLC"
+version: "website-password-requirements-2026-v2"
+date-released: 2027-01-01
+url: "https://generatemypassword.com/statistics/website-password-requirements/"
+license: CC-BY-4.0
+abstract: "Purposive 100-service snapshot observed October 22, 2026, with AI-assisted editorial correction approved January 1, 2027."

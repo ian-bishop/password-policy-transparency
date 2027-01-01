@@ -1,0 +1,17 @@
+Research content license — Creative Commons Attribution 4.0 International
+
+Approved by United Internet Ventures LLC on January 1, 2027.
+
+The original research report, structured research dataset (including the
+original 2026 snapshot and the revised v2 JSON and CSV), and original
+descriptive figures derived from that dataset are licensed under CC BY 4.0.
+License: https://creativecommons.org/licenses/by/4.0/
+
+Attribute GenerateMyPassword / United Internet Ventures LLC. Cite the applicable
+release and source study:
+https://generatemypassword.com/statistics/website-password-requirements/
+Link to the license and indicate any changes.
+
+This grant excludes third-party linked source material, website and tools,
+software code, reproduction script, and deployment documentation. No software
+license is granted here. The publisher approved the v2 release on January 1, 2027. License approval is not external repository submission approval.
