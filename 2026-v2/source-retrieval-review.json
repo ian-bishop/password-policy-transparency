@@ -1,0 +1,673 @@
+[
+  {
+    "url": "https://cash.app/learn/getting-started/what-is-cash-app-and-how-does-it-work",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://developers.cloudflare.com/fundamentals/account/create-account/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://developers.cloudflare.com/fundamentals/user-profiles/2fa/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://docs.digitalocean.com/platform/accounts/settings/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://docs.docker.com/security/authentication/2fa/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://docs.github.com/en/authentication/authenticating-with-a-passkey",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-strong-password",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://docs.gitlab.com/auth/passkeys/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://docs.gitlab.com/user/gitlab_com/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://docs.netlify.com/accounts-and-billing/user-settings/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved",
+    "redirect": "https://docs.netlify.com/manage/workspaces-and-account/personal-user-settings/overview/"
+  },
+  {
+    "url": "https://docs.npmjs.com/creating-a-strong-password/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/15994/p/989",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62531/~/how-to-manage-passkey-authentication-for-a-nintendo-account",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://en.help.roblox.com/hc/en-us/articles/20669991483156-Logging-in-with-a-Passkey",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://en.help.roblox.com/hc/en-us/articles/4416940180500-Why-am-I-seeing-a-banner-asking-me-to-change-my-password",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://global-selling.mercadolibre.com/hub/registration?contextual=cbt_open&entity=pj",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "unavailable"
+  },
+  {
+    "url": "https://help.coinbase.com/en/coinbase/getting-started/getting-started-with-coinbase/2-step-verification",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.coinbase.com/en/pro/privacy-and-security/avoiding-phishing-and-scams/password-requirements",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.crunchyroll.com/hc/en-us/articles/22728708616852-Getting-started-on-Crunchyroll-website",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "insufficient text",
+    "redirect": "https://help.crunchyroll.com/"
+  },
+  {
+    "url": "https://help.disneyplus.com/article/disneyplus-change-password",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.doordash.com/en-us/consumers/article/received-a-password-reset-required-email-from-doordash",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.dropbox.com/account-access/passkey-log-in",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.ea.com/en//articles/security-and-rules/secure-your-ea-account/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.ea.com/en/articles/ea-account/locked-out-of-ea-account/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.etsy.com/hc/en-gb/articles/360059447973-I-Received-a-Security-Code-Email-from-Etsy",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.flo.health/hc/en-us/articles/4406826484500-Setting-up-your-Flo-account",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.hulu.com/article/hulu-account-security",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.lyft.com/hc/en-us/all/articles/115012926947-How-to-create-a-Lyft-account",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.max.com/me-en/Answer/Detail/000002509",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved",
+    "redirect": "https://help.hbomax.com/me-en/Answer/Detail/000002509"
+  },
+  {
+    "url": "https://help.netflix.com/de/node/54078",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.netflix.com/en/node/128825",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.pinterest.com/en/article/reset-your-password",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.quizlet.com/hc/en-us/articles/360032346311-Trouble-logging-in",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.researchgate.net/getting-started/signing-up-for-researchgate",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.revolut.com/en-US/help/profile-and-plan/log-in-issues/what-are-passkeys/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.skyscanner.net/hc/en-us/articles/18191454525969-How-do-I-change-my-password",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.snapchat.com/hc/en-us/articles/27317385968532-How-do-I-use-Passkeys-on-Snapchat",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.snapchat.com/hc/en-us/articles/7012304746644-What-steps-can-I-take-to-help-protect-my-security-and-safety-on-Snapchat",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.soundcloud.com/hc/pt-br/articles/115003446087-Redefinindo-sua-senha",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved",
+    "redirect": "https://help.soundcloud.com/hc/pt-br/articles/115003446087-Como-Redefinir-Sua-Senha"
+  },
+  {
+    "url": "https://help.steampowered.com/en/faqs/view/6639-EB3C-EC79-FF60",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "insufficient text",
+    "followup": "Official indexed source text retrieved and compared."
+  },
+  {
+    "url": "https://help.target.com/help/subcategoryarticle?childcat=Reset+password&parentcat=Target+Account",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved",
+    "redirect": "https://www.target.com/help/articles/target-account/reset-password"
+  },
+  {
+    "url": "https://help.target.com/help/targetguesthelparticledetail?articleId=ka95d0000000Rq9AAE&articleTitle=How+do+I+create+a+Target+account%3F&clickSearchVar=Search+Results&searchQuery=can+someone+else+pick+up+my+order",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved",
+    "redirect": "https://www.target.com/help/article/000062913"
+  },
+  {
+    "url": "https://help.tumblr.com/knowledge-base/protecting-your-account/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.twitch.tv/s/article/creating-a-strong-password?language=es",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "insufficient text",
+    "followup": "Official indexed source text retrieved and compared."
+  },
+  {
+    "url": "https://help.uber.com/riders/article/-?nodeId=61701cda-3615-43b2-8187-1440e91035d8",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.venmo.com/cs/articles/signing-in-faq-vhel229",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://help.x.com/en/managing-your-account/how-to-use-passkey",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://helpx.adobe.com/account/individual/sign-in-and-security/sign-in-methods/passkeys-overview.html",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://monzo.com/help/monzo-fraud-category/keep-your-account-safe",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://pay.amazon.com/help/201754680",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://pay.amazon.com/help/201754750",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://robinhood.com/us/en/support/articles/best-practices/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://robinhood.com/us/en/support/articles/passkeys/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://slack.com/help/articles/212681477-Sign-in-to-Slack",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://stackoverflow.com/legal/privacy-policy",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.academia.edu/hc/en-us/articles/360042888234-How-to-update-the-password-in-your-settings",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.apple.com/en-ca/guide/security/secbd5822138/web",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.atlassian.com/atlassian-account/docs/access-your-atlassian-account-with-a-passkey/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.atlassian.com/atlassian-account/docs/protect-your-atlassian-account",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.box.com/hc/en-us/articles/360044193273-Best-Practice-Choosing-Security-Settings",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.calm.com/hc/en-us/articles/10478569703963-How-to-Log-In-and-Log-Out-of-Your-Calm-Account",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.discord.com/hc/en-us/articles/25966860846231-Security-Keys-Passkeys-and-Passwordless-Login-on-Discord",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.edx.org/hc/en-us/articles/206914987-What-if-I-am-having-login-problems-or-forgot-my-password",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.google.com/accounts/answer/13548313?hl=en",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.google.com/accounts/answer/32040?hl=en-PW",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.google.com/product-documentation/answer/14226283?hl=en-419",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.khanacademy.org/hc/en-us/articles/202487480-How-do-I-reset-my-password",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/security/create-save-passkey",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.myfitnesspal.com/hc/en-us/articles/360032273512-How-to-retrieve-a-forgotten-password-or-username",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.n26.com/en-at/security/passwords-and-codes/how-to-change-your-password",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.reddithelp.com/hc/en-us/articles/49063461551252-What-are-passkeys-and-how-do-I-set-it-up",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.riotgames.com/en-us/riot/account/protecting-your-account",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.spotify.com/jm/article/protect-your-account/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.strava.com/en-us/articles/15401976-forgot-your-password",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.tiktok.com/en/log-in-troubleshoot/log-in/log-in-with-a-passkey",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "unavailable"
+  },
+  {
+    "url": "https://support.udemy.com/hc/en-us/sections/4411129698327-Account-security?type=student",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "insufficient text",
+    "redirect": "https://success.udemy.com/s/?language=en_US"
+  },
+  {
+    "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0061483",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083521",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://us.shein.com/robot?cdn_rsite=cf&page=navigationBar&page_name=page_home&rep=dir&ret=us",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "insufficient text"
+  },
+  {
+    "url": "https://vercel.com/docs/accounts",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://wise.com/help/articles/4OTG2Z93XXyaurUviZRg5O/how-can-i-use-a-passkey",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.agoda.com/info/agoda-policies.html",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "insufficient text"
+  },
+  {
+    "url": "https://www.airbnb.com/help/article/4094",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.canva.com/en_in/help/sign-up-log-in-variantb/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.canva.com/help/protect-account/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.coursera.support/s/article/learner-000002204?language=en_US",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "insufficient text"
+  },
+  {
+    "url": "https://www.ebay.com/help/account/account-safety/protecting-account?id=4872",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.epicgames.com/help/c-34254770/c-5719365892123/a24989601?lang=en-US",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.epicgames.com/help/en-US/c-Category_EpicAccount/c-EpicAccountServices/a000084798?lang=en-US",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved",
+    "redirect": "https://www.epicgames.com/help/c-45487929/c-40721840/a11661934?lang=en-US"
+  },
+  {
+    "url": "https://www.expedia.com/lp/b/getintouch",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.facebook.com/help/1167409720358611",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "redirected to login",
+    "redirect": "https://www.facebook.com/login/?next=https://www.facebook.com/help/1167409720358611"
+  },
+  {
+    "url": "https://www.healthifyme.com/new",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.klarna.com/uk/security/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.linkedin.com/help/linkedin/answer/a1375084",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.linkedin.com/help/linkedin/answer/a1621596",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.mediawiki.org/wiki/Product_Safety_and_Integrity/Account_Security",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.mediawiki.org/wiki/Wikimedia_Security_Team/Password_strengthening_2019",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.notion.com/en-gb/help/account-settings",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.notion.com/en-gb/help/passkeys",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.paypal.com/gi/cshelp/article/why-cant-i-view-my-password-help681",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.paypal.com/us/cshelp/article/what-is-a-passkey-and-how-do-i-use-it-to-log-in-to-my-paypal-account-help997",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.peacocktv.com/help/article/how-do-i-reset-my-password",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.playstation.com/en-us/support/account/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.playstation.com/en-us/support/account/security-best-practice/",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.temu.com/hr-en/support/c3/how-can-i-reset--f-55-s-136.html",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "insufficient text"
+  },
+  {
+    "url": "https://www.temu.com/pt/support/c3/como--alterar-a---passe-f-54-s-107.html",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "insufficient text"
+  },
+  {
+    "url": "https://www.ubisoft.com/en-us/help?isSso=true",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "insufficient text"
+  },
+  {
+    "url": "https://www.walmart.com/help/article/manage-password/35d7915384d44826ab2ccb7d7a69493c",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.walmart.com/help/article/passkeys/79bc4a57374146c497ebe3bf8d4f9b10",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  },
+  {
+    "url": "https://www.zocdoc.com/patient-help/en/articles/8839064-how-do-i-log-in-to-zocdoc",
+    "accessed_on": "2027-01-01",
+    "method": "web retrieval",
+    "result": "retrieved"
+  }
+]

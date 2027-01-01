@@ -1,0 +1,79 @@
+[
+  {
+    "service": "paypal",
+    "field": "minimum_length",
+    "before": 8,
+    "after": "unknown",
+    "reason": "The Gibraltar help article gives advisory wording and does not establish mandatory US consumer rules. The US passkey article supports the passkey disclosure."
+  },
+  {
+    "service": "paypal",
+    "field": "maximum_length",
+    "before": 20,
+    "after": "unknown",
+    "reason": "The Gibraltar help article gives advisory wording and does not establish mandatory US consumer rules. The US passkey article supports the passkey disclosure."
+  },
+  {
+    "service": "paypal",
+    "field": "composition_rule",
+    "before": "yes",
+    "after": "unknown",
+    "reason": "The Gibraltar help article gives advisory wording and does not establish mandatory US consumer rules. The US passkey article supports the passkey disclosure."
+  },
+  {
+    "service": "coinbase",
+    "field": "maximum_length",
+    "before": 72,
+    "after": "unknown",
+    "reason": "The original Coinbase Pro article describes truncation after 72 characters, not an input maximum. Its autofill and screening descriptions are not established for the sampled consumer account. The current consumer article supports the eight-character minimum and password-manager recommendation, but conflicts with Pro regarding composition; retain unknown. The consumer 2FA article documents passkeys as a second factor."
+  },
+  {
+    "service": "coinbase",
+    "field": "autofill_allowed",
+    "before": "yes",
+    "after": "unknown",
+    "reason": "The original Coinbase Pro article describes truncation after 72 characters, not an input maximum. Its autofill and screening descriptions are not established for the sampled consumer account. The current consumer article supports the eight-character minimum and password-manager recommendation, but conflicts with Pro regarding composition; retain unknown. The consumer 2FA article documents passkeys as a second factor."
+  },
+  {
+    "service": "coinbase",
+    "field": "compromised_password_screening_disclosed",
+    "before": "yes",
+    "after": "unknown",
+    "reason": "The original Coinbase Pro article describes truncation after 72 characters, not an input maximum. Its autofill and screening descriptions are not established for the sampled consumer account. The current consumer article supports the eight-character minimum and password-manager recommendation, but conflicts with Pro regarding composition; retain unknown. The consumer 2FA article documents passkeys as a second factor."
+  },
+  {
+    "service": "tiktok",
+    "field": "passkey_available",
+    "before": "yes",
+    "after": "unknown",
+    "reason": "Direct help article unavailable in recheck; official search listing references passkeys but does not establish account scope."
+  },
+  {
+    "service": "bitbucket",
+    "field": "compromised_password_screening_disclosed",
+    "before": "yes",
+    "after": "unknown",
+    "reason": "Atlassian documentation describes invalidating an existing breached credential; prospective screening is not established."
+  },
+  {
+    "service": "epic-games",
+    "field": "minimum_length",
+    "before": 8,
+    "after": "unknown",
+    "reason": "Current reset help states ten characters, versus the original eight. The historical rule cannot be resolved in this editorial correction; retain both dates and exclude the disputed minimum."
+  },
+  {
+    "service": "roblox",
+    "field": "compromised_password_screening_disclosed",
+    "before": "yes",
+    "after": "unknown",
+    "reason": "The cited warning describes detection of potentially stolen existing passwords and forced changes; prospective screening is not established."
+  },
+  {
+    "service": "wikipedia",
+    "field": "composition_rule",
+    "before": "no",
+    "after": "unknown",
+    "reason": "The cited 2019 policy lists length and blocklist requirements but does not explicitly rule out other composition rules."
+  }
+]
